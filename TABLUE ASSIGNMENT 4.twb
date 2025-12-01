@@ -1,0 +1,2259 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Globle (GlobleData)' inline='true' name='federated.0jy2ciq0v2093319taa2v0s1e256' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='GlobleData' name='excel-direct.0n195z81vhrmy1191q43t1gc6yes'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Tejar/Downloads/Assignment-4-/Assignment-4/GlobleData.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0n195z81vhrmy1191q43t1gc6yes' name='Globle' table='[Globle$]' type='table'>
+          <columns gridOrigin='A1:F230:no:A1:F230:0' header='yes' outcome='6'>
+            <column datatype='integer' name='S.No.' ordinal='0' />
+            <column datatype='string' name='Country' ordinal='1' />
+            <column datatype='string' name='Continent' ordinal='2' />
+            <column datatype='string' name='Region' ordinal='3' />
+            <column datatype='integer' name='Population 2018' ordinal='4' />
+            <column datatype='integer' name='Population 2019' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:F230:no:A1:F230:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>S.No.</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[S.No.]</local-name>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias>S.No.</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Continent</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Continent]</local-name>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias>Continent</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population 2018</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population 2018]</local-name>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias>Population 2018</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population 2019</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population 2019]</local-name>
+            <parent-name>[Globle]</parent-name>
+            <remote-alias>Population 2019</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Population Change' datatype='integer' name='[Calculation_1461699565585825792]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Population 2019] - [Population 2018]' />
+      </column>
+      <column datatype='string' name='[Continent]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Globle' datatype='table' name='[__tableau_internal_object_id__].[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]' role='measure' type='quantitative' />
+      <drill-paths>
+        <drill-path name='GeoHierarchy'>
+          <field>[Country]</field>
+          <field>[Region]</field>
+          <field>[Continent]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Tejar/AppData/Local/Temp/TableauTemp/#TableauTemp_0jmibfb1o5t3zu144pfsi0sp65co.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/29/2025 02:15:27 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>S.No.</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[S.No.]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>S.No.</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Globle</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>229</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Globle</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>229</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Continent</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Continent]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Continent</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Globle</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Globle</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Population 2018</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Population 2018]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Population 2018</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Globle</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>229</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Population 2019</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Population 2019]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Population 2019</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Globle</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>229</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Globle' id='Globle_2998F0FC72FF4424A5DDE7D2F6BA1BBB'>
+            <properties context=''>
+              <relation connection='excel-direct.0n195z81vhrmy1191q43t1gc6yes' name='Globle' table='[Globle$]' type='table'>
+                <columns gridOrigin='A1:F230:no:A1:F230:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='S.No.' ordinal='0' />
+                  <column datatype='string' name='Country' ordinal='1' />
+                  <column datatype='string' name='Continent' ordinal='2' />
+                  <column datatype='string' name='Region' ordinal='3' />
+                  <column datatype='integer' name='Population 2018' ordinal='4' />
+                  <column datatype='integer' name='Population 2019' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='NationData (DataNation)' inline='true' name='federated.0kexatt1xnc4n111prikd1e06zyu' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='DataNation' name='excel-direct.14rfd3w1af66cz134lkd10idmuwh'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Tejar/Downloads/Assignment-4-/Assignment-4/DataNation.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.14rfd3w1af66cz134lkd10idmuwh' name='NationData' table='[NationData$]' type='table'>
+          <columns gridOrigin='A1:I54:no:A1:I54:0' header='yes' outcome='6'>
+            <column datatype='string' name='CityName' ordinal='0' />
+            <column datatype='string' name='State' ordinal='1' />
+            <column datatype='string' name='Capital Ind' ordinal='2' />
+            <column datatype='string' name='Metro Ind' ordinal='3' />
+            <column datatype='integer' name='Population Current' ordinal='4' />
+            <column datatype='integer' name='Birth' ordinal='5' />
+            <column datatype='real' name='Death Rate' ordinal='6' />
+            <column datatype='real' name='Per Person Income' ordinal='7' />
+            <column datatype='date' name='Last Election Date' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:I54:no:A1:I54:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CityName</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[CityName]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>CityName</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Capital Ind</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Capital Ind]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Capital Ind</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Metro Ind</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Metro Ind]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Metro Ind</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population Current</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population Current]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Population Current</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Birth</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Birth]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Birth</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Death Rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Death Rate]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Death Rate</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Per Person Income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Per Person Income]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Per Person Income</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Last Election Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Last Election Date]</local-name>
+            <parent-name>[NationData]</parent-name>
+            <remote-alias>Last Election Date</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Cleancity' datatype='string' name='[Calculation_1461699565596033026]' role='dimension' semantic-role='[City].[Name]' type='nominal'>
+        <calculation class='tableau' formula='IF CONTAINS([CityName], &quot;[&quot;)&#13;&#10;THEN LEFT([CityName], FIND([CityName], &quot;[&quot;) - 1)&#13;&#10;ELSE [CityName]&#13;&#10;END' />
+      </column>
+      <column caption='COASTAL' datatype='string' name='[CityName (group)]' role='dimension' type='nominal'>
+        <calculation class='categorical-bin' column='[CityName]' new-bin='true'>
+          <bin default-name='true' value='&quot;Chennai[CH7], Mumbai[MU9], Vishakhapatnam[VI3]&quot;'>
+            <value>&quot;Chennai[CH7]&quot;</value>
+            <value>&quot;Mumbai[MU9]&quot;</value>
+            <value>&quot;Vishakhapatnam[VI3]&quot;</value>
+          </bin>
+        </calculation>
+      </column>
+      <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='NationData' datatype='table' name='[__tableau_internal_object_id__].[NationData_34094E3411364AAAB2D40F4CB45BB998]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Tejar/AppData/Local/Temp/TableauTemp/#TableauTemp_0ac8laa0mi41rq10flab60gccc29.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/29/2025 02:17:26 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>CityName</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[CityName]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CityName</remote-alias>
+              <ordinal>0</ordinal>
+              <family>NationData</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>53</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>1</ordinal>
+              <family>NationData</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Capital Ind</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Capital Ind]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Capital Ind</remote-alias>
+              <ordinal>2</ordinal>
+              <family>NationData</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Metro Ind</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Metro Ind]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Metro Ind</remote-alias>
+              <ordinal>3</ordinal>
+              <family>NationData</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Population Current</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Population Current]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Population Current</remote-alias>
+              <ordinal>4</ordinal>
+              <family>NationData</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Birth</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Birth]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Birth</remote-alias>
+              <ordinal>5</ordinal>
+              <family>NationData</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>43</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Death Rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Death Rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Death Rate</remote-alias>
+              <ordinal>6</ordinal>
+              <family>NationData</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>39</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Per Person Income</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Per Person Income]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Per Person Income</remote-alias>
+              <ordinal>7</ordinal>
+              <family>NationData</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Last Election Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Last Election Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Last Election Date</remote-alias>
+              <ordinal>8</ordinal>
+              <family>NationData</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>53</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[NationData_34094E3411364AAAB2D40F4CB45BB998]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='NationData' id='NationData_34094E3411364AAAB2D40F4CB45BB998'>
+            <properties context=''>
+              <relation connection='excel-direct.14rfd3w1af66cz134lkd10idmuwh' name='NationData' table='[NationData$]' type='table'>
+                <columns gridOrigin='A1:I54:no:A1:I54:0' header='yes' outcome='6'>
+                  <column datatype='string' name='CityName' ordinal='0' />
+                  <column datatype='string' name='State' ordinal='1' />
+                  <column datatype='string' name='Capital Ind' ordinal='2' />
+                  <column datatype='string' name='Metro Ind' ordinal='3' />
+                  <column datatype='integer' name='Population Current' ordinal='4' />
+                  <column datatype='integer' name='Birth' ordinal='5' />
+                  <column datatype='real' name='Death Rate' ordinal='6' />
+                  <column datatype='real' name='Per Person Income' ordinal='7' />
+                  <column datatype='date' name='Last Election Date' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population 2019]' derivation='Sum' name='[sum:Population 2019:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0jy2ciq0v2093319taa2v0s1e256].[Longitude (generated)]' field-type='quantitative' max='21827683.688295297' min='-8826854.439387612' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0jy2ciq0v2093319taa2v0s1e256].[Latitude (generated)]' field-type='quantitative' max='9348497.3958373517' min='-6738103.5061457064' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' />
+              <text column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Country:nk]' />
+              <lod column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Country:nk]' />
+              <lod column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Country:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[Latitude (generated)]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{E9AEB08B-E104-407B-A439-657002EC1ABF}' />
+    </worksheet>
+    <worksheet name='Sheet 10'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column datatype='string' name='[Continent]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column-instance column='[Continent]' derivation='None' name='[none:Continent:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population 2019]' derivation='Sum' name='[sum:Population 2019:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Shape' />
+            <encodings>
+              <shape column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Continent:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='shape' value=':filled/times' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Continent:nk]</cols>
+      </table>
+      <simple-id uuid='{85A363D7-CD43-42D1-9ADC-A2713C42970A}' />
+    </worksheet>
+    <worksheet name='Sheet 11'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column caption='Population Change' datatype='integer' name='[Calculation_1461699565585825792]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Population 2019] - [Population 2018]' />
+            </column>
+            <column datatype='integer' name='[Population 2018]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1461699565585825792]' derivation='Sum' name='[sum:Calculation_1461699565585825792:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' />
+              <text column='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='205' />
+                <format attr='maxwidth' value='205' />
+                <format attr='minheight' value='440' />
+                <format attr='maxheight' value='440' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Region:nk]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]</cols>
+      </table>
+      <simple-id uuid='{14DBA79C-A8C7-44AA-A32A-186C5DCF5B19}' />
+    </worksheet>
+    <worksheet name='Sheet 12'>
+      <table>
+        <view>
+          <datasources />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{87E55F60-B907-4562-BB7A-DA13B60DD467}' />
+    </worksheet>
+    <worksheet name='Sheet 13'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>DR &amp; Population (Dual Axis Chart)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='real' name='[Death Rate]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Population Current]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Death Rate]' derivation='Sum' name='[sum:Death Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Population Current]' derivation='Sum' name='[sum:Population Current:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kexatt1xnc4n111prikd1e06zyu].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Population Current:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kexatt1xnc4n111prikd1e06zyu].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kexatt1xnc4n111prikd1e06zyu].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Population Current:qk] + [federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk])</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</cols>
+      </table>
+      <simple-id uuid='{035810C6-6E55-43D6-ABA5-69E8BD0A774C}' />
+    </worksheet>
+    <worksheet name='Sheet 14'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Prominent Cities with High Population</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='integer' name='[Population Current]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population Current]' derivation='Sum' name='[sum:Population Current:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Population Current:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Population Current:qk]</cols>
+      </table>
+      <simple-id uuid='{700A7DA6-F294-4C97-9CFD-C519AF3F9AF2}' />
+    </worksheet>
+    <worksheet name='Sheet 15'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Death Rate of Cities</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='real' name='[Death Rate]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Death Rate]' derivation='Sum' name='[sum:Death Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]</cols>
+      </table>
+      <simple-id uuid='{238CEBCC-D470-45E5-8DCE-5C054115ED77}' />
+    </worksheet>
+    <worksheet name='Sheet 16'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>COASTAL</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column caption='COASTAL' datatype='string' name='[CityName (group)]' role='dimension' type='nominal'>
+              <calculation class='categorical-bin' column='[CityName]' new-bin='true'>
+                <bin default-name='true' value='&quot;Chennai[CH7], Mumbai[MU9], Vishakhapatnam[VI3]&quot;'>
+                  <value>&quot;Chennai[CH7]&quot;</value>
+                  <value>&quot;Mumbai[MU9]&quot;</value>
+                  <value>&quot;Vishakhapatnam[VI3]&quot;</value>
+                </bin>
+              </calculation>
+            </column>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='real' name='[Death Rate]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Death Rate]' derivation='Sum' name='[sum:Death Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0kexatt1xnc4n111prikd1e06zyu].[CityName (group)]'>
+            <groupfilter function='member' level='[CityName (group)]' member='&quot;Chennai[CH7], Mumbai[MU9], Vishakhapatnam[VI3]&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0kexatt1xnc4n111prikd1e06zyu].[CityName (group)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]</cols>
+      </table>
+      <simple-id uuid='{D5EFBE65-9C44-4A9C-A7F6-52A379251B5B}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>POPULATION CHANGE (2018 → 2019)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column caption='Population Change' datatype='integer' name='[Calculation_1461699565585825792]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Population 2019] - [Population 2018]' />
+            </column>
+            <column datatype='integer' name='[Population 2018]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1461699565585825792]' derivation='Sum' name='[sum:Calculation_1461699565585825792:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='real' name='[Death Rate]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Death Rate]' derivation='Sum' name='[sum:Death Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' />
+              <text column='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#f28e2b' />
+                <format attr='mark-color' value='#f9a655' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{9B0C7CBE-21E6-4E77-9271-CDBF104BEE83}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population 2019]' derivation='Sum' name='[sum:Population 2019:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Region:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([Population 2019])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Region:nk]' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-manual-selection-is-empty='true' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Region:nk]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]</cols>
+      </table>
+      <simple-id uuid='{F5AD6D00-7262-4B02-BBB9-D081E3647D6A}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='real' name='[Death Rate]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Death Rate]' derivation='Sum' name='[sum:Death Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' palette='red_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' />
+              <text column='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]</cols>
+      </table>
+      <simple-id uuid='{49615762-C1B4-4274-8910-3B000B4B767A}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column caption='COASTAL' datatype='string' name='[CityName (group)]' role='dimension' type='nominal'>
+              <calculation class='categorical-bin' column='[CityName]' new-bin='true'>
+                <bin default-name='true' value='&quot;Chennai[CH7], Mumbai[MU9], Vishakhapatnam[VI3]&quot;'>
+                  <value>&quot;Chennai[CH7]&quot;</value>
+                  <value>&quot;Mumbai[MU9]&quot;</value>
+                  <value>&quot;Vishakhapatnam[VI3]&quot;</value>
+                </bin>
+              </calculation>
+            </column>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='integer' name='[Population Current]' role='measure' type='quantitative' />
+            <column-instance column='[CityName]' derivation='None' name='[none:CityName:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population Current]' derivation='Sum' name='[sum:Population Current:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0kexatt1xnc4n111prikd1e06zyu].[CityName (group)]'>
+            <groupfilter function='member' level='[CityName (group)]' member='&quot;Chennai[CH7], Mumbai[MU9], Vishakhapatnam[VI3]&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0kexatt1xnc4n111prikd1e06zyu].[CityName (group)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Population Current:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[none:CityName:nk]</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Population Current:qk]</cols>
+      </table>
+      <simple-id uuid='{4BE9E309-5638-4E8B-B8D0-8A7541AD3B69}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='NationData (DataNation)' name='federated.0kexatt1xnc4n111prikd1e06zyu' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0kexatt1xnc4n111prikd1e06zyu'>
+            <column caption='Cleancity' datatype='string' name='[Calculation_1461699565596033026]' role='dimension' semantic-role='[City].[Name]' type='nominal'>
+              <calculation class='tableau' formula='IF CONTAINS([CityName], &quot;[&quot;)&#13;&#10;THEN LEFT([CityName], FIND([CityName], &quot;[&quot;) - 1)&#13;&#10;ELSE [CityName]&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[CityName]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column-instance column='[Calculation_1461699565596033026]' derivation='None' name='[none:Calculation_1461699565596033026:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0kexatt1xnc4n111prikd1e06zyu].[Longitude (generated)]' field-type='quantitative' max='11690522.644420937' min='4692215.4924172675' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0kexatt1xnc4n111prikd1e06zyu].[Latitude (generated)]' field-type='quantitative' max='4572997.6098539503' min='920596.55377367372' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map-layer'>
+            <format attr='enabled' id='b01002_001e' value='false' />
+            <format attr='enabled' id='b01002_002e' value='false' />
+            <format attr='enabled' id='b01002_003e' value='false' />
+            <format attr='enabled' id='dp02_0001e' value='false' />
+            <format attr='enabled' id='dp02_0015e' value='false' />
+            <format attr='enabled' id='dp03_0027e_plus_dp03_0029e' value='false' />
+            <format attr='enabled' id='dp03_0028e' value='false' />
+            <format attr='enabled' id='dp03_0030e_plus_dp03_0031e' value='false' />
+            <format attr='enabled' id='dp03_0062e' value='false' />
+            <format attr='enabled' id='dp03_0088e' value='false' />
+            <format attr='enabled' id='dp04_0001e' value='false' />
+            <format attr='enabled' id='dp04_0046e' value='false' />
+            <format attr='enabled' id='dp04_0047e' value='false' />
+            <format attr='enabled' id='dp04_0089e' value='false' />
+            <format attr='enabled' id='dp05_0001e' value='false' />
+            <format attr='enabled' id='dp05_0002e_div_dp05_0003e' value='false' />
+            <format attr='enabled' id='dp05_0032e' value='false' />
+            <format attr='enabled' id='dp05_0033e' value='false' />
+            <format attr='enabled' id='dp05_0034e' value='false' />
+            <format attr='enabled' id='dp05_0039e' value='false' />
+            <format attr='enabled' id='dp05_0047e' value='false' />
+            <format attr='enabled' id='dp05_0053e' value='false' />
+            <format attr='enabled' id='dp05_0066e' value='false' />
+            <format attr='enabled' id='dp05_0077e' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0' />
+            <format attr='map-style' value='streets' />
+            <format attr='wrap' value='false' />
+          </style-rule>
+          <style-rule element='map-data-layer'>
+            <format attr='palette' value='tableau-map-blue-green-light' />
+            <format attr='geo-area-type' value='State' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <lod column='[federated.0kexatt1xnc4n111prikd1e06zyu].[none:Calculation_1461699565596033026:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.51574587821960449' />
+                <format attr='mark-color' value='#f9a655' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0kexatt1xnc4n111prikd1e06zyu].[Latitude (generated)]</rows>
+        <cols>[federated.0kexatt1xnc4n111prikd1e06zyu].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{C70E0C4A-CC99-4F43-921A-35D07D24F572}' />
+    </worksheet>
+    <worksheet name='Sheet 7'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Using Global Data for Population Analysis</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column datatype='string' name='[Continent]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column-instance column='[Continent]' derivation='None' name='[none:Continent:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population 2019]' derivation='Sum' name='[sum:Population 2019:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Continent:nk]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]</cols>
+      </table>
+      <simple-id uuid='{BD4B9576-E586-4A4F-AEF2-10CC09600D91}' />
+    </worksheet>
+    <worksheet name='Sheet 8'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book'>Continent → Country → Region Hierarchy (GlobalData)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population 2019]' derivation='Sum' name='[sum:Population 2019:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Country:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Country:nk]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]</cols>
+      </table>
+      <simple-id uuid='{B944C5A5-89EE-4465-827A-E602C49B426D}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Globle (GlobleData)' name='federated.0jy2ciq0v2093319taa2v0s1e256' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0jy2ciq0v2093319taa2v0s1e256'>
+            <column datatype='string' name='[Continent]' role='dimension' semantic-role='[Country].[Name]' type='nominal' />
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='integer' name='[Population 2019]' role='measure' type='quantitative' />
+            <column-instance column='[Continent]' derivation='None' name='[none:Continent:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Population 2019]' derivation='Sum' name='[sum:Population 2019:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0jy2ciq0v2093319taa2v0s1e256].[Longitude (generated)]' field-type='quantitative' max='23626624.292529006' min='-17744112.438665532' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0jy2ciq0v2093319taa2v0s1e256].[Latitude (generated)]' field-type='quantitative' max='10919417.254440773' min='-10380369.043136477' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' palette='blue_teal_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' />
+              <size column='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' />
+              <text column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Continent:nk]' />
+              <lod column='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Country:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0jy2ciq0v2093319taa2v0s1e256].[Latitude (generated)]</rows>
+        <cols>[federated.0jy2ciq0v2093319taa2v0s1e256].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{57BD6DD2-1EF4-4291-995C-F0CB5E8B73CE}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='1260' maxwidth='1450' minheight='560' minwidth='420' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97250' id='7' param='horz' type-v2='layout-flow' w='98576' x='712' y='1375'>
+            <zone h='97250' id='5' type-v2='layout-basic' w='6761' x='712' y='1375'>
+              <zone h='97250' id='3' name='Sheet 11' w='6761' x='712' y='1375'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='1032' h='97250' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='91815' x='7473' y='1375'>
+              <zone h='13918' id='8' name='Sheet 11' pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' type-v2='color' w='91815' x='7473' y='1375'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='34707' id='10' name='Sheet 4' show-caption='true' w='91815' x='7473' y='15293'>
+                <layout-cache fixed-size-h='1241' minwidth='284' type-h='fixed' type-w='scalable' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='34707' id='9' name='Sheet 10' w='91815' x='7473' y='50000'>
+                <layout-cache cell-count-w='5' minheight='206' non-cell-size-w='68' type-h='scalable' type-w='cell' />
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='13918' id='11' name='Sheet 4' pane-specification-id='0' param='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' type-v2='color' w='91815' x='7473' y='84707'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1000' minheight='1000' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='13' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97250' id='12' param='vert' type-v2='layout-flow' w='98576' x='712' y='1375'>
+                <zone fixed-size='280' h='97250' id='3' is-fixed='true' name='Sheet 11' w='6761' x='712' y='1375'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='13918' id='8' name='Sheet 11' pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' type-v2='color' w='91815' x='7473' y='1375'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='34707' id='10' is-fixed='true' name='Sheet 4' show-caption='true' w='91815' x='7473' y='15293'>
+                  <layout-cache fixed-size-h='1241' minwidth='284' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='13918' id='11' name='Sheet 4' pane-specification-id='0' param='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' type-v2='color' w='91815' x='7473' y='84707'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='34707' id='9' is-fixed='true' name='Sheet 10' w='91815' x='7473' y='50000'>
+                  <layout-cache cell-count-w='5' minheight='206' non-cell-size-w='68' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{188BDD70-6BD2-4621-B33A-789B2C6452C9}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='75'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{42E5A3AC-D429-45C9-B817-5AA45BB3A79D}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='100'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{1AFDFBE1-429D-4CA8-8F13-16E04065E2F4}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{17ED73C4-3C3F-413B-A4C8-E931D44B3B4D}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0kexatt1xnc4n111prikd1e06zyu].[sum:Death Rate:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DD1EA242-7C91-4591-B978-5489C027BFBE}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1894FD8C-2DFA-435A-BC32-06D067CD4A45}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{36EE9B3F-197C-4495-BD6B-903AA6F72E58}' />
+    </window>
+    <window class='worksheet' name='Sheet 7'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5092A1F3-F9B0-4215-AEF1-AD4089206E18}' />
+    </window>
+    <window class='worksheet' name='Sheet 8'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{87C3CD47-B28C-4BCE-91F2-9492FF0C4848}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' type='size' />
+            <card pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Population 2019:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{59B68805-0418-4F6D-8BCE-20E9C989D37E}' />
+    </window>
+    <window class='worksheet' name='Sheet 10'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[none:Continent:nk]' type='shape' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0BA58273-B5A8-49C7-AEF6-C0D2A71199B3}' />
+    </window>
+    <window class='worksheet' name='Sheet 11'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0jy2ciq0v2093319taa2v0s1e256].[sum:Calculation_1461699565585825792:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{71629B3C-54E8-468D-986C-ED6EEC4624CB}' />
+    </window>
+    <window class='worksheet' name='Sheet 12'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F26A1EC1-CEEC-48D5-AD93-11A8D8F72985}' />
+    </window>
+    <window class='worksheet' name='Sheet 13'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0kexatt1xnc4n111prikd1e06zyu].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8251D097-8C8C-4856-872F-46A057BE21B4}' />
+    </window>
+    <window class='worksheet' name='Sheet 14'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2EC1353E-D033-4BD3-9B2E-95D1C01CCD0C}' />
+    </window>
+    <window class='worksheet' name='Sheet 15'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4F965504-2522-4662-977D-0C4E6EB8BE85}' />
+    </window>
+    <window class='worksheet' name='Sheet 16'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{10D58CCE-6BE7-4C3F-A016-6C25B82D932C}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 10'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 11' />
+        <viewpoint name='Sheet 4' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{1523D4C8-9876-4DB7-84B7-B4CE30738A56}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
